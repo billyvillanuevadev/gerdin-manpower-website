@@ -1,6 +1,10 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+    // Keep existing paths for backward compatibility
     "./src/**/*.{html,js}",
     "./dist/**/*.html"
   ],
@@ -58,6 +62,10 @@ module.exports = {
           800: '#1f2937',
           900: '#111827',
           950: '#030712'
+        },
+        'gerdin-blue': {
+          100: '#dbeafe',
+          600: '#2563eb',
         }
       },
       fontFamily: {
@@ -73,7 +81,31 @@ module.exports = {
           xl: '5rem',
           '2xl': '6rem'
         }
-      }
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.7s cubic-bezier(0, 0, 0.2, 1)',
+        'fade-in-up': 'fadeInUp 0.7s cubic-bezier(0, 0, 0.2, 1)',
+        'fade-in-left': 'fadeInLeft 0.7s cubic-bezier(0, 0, 0.2, 1)',
+        'fade-in-right': 'fadeInRight 0.7s cubic-bezier(0, 0, 0.2, 1)',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0', transform: 'translateY(2rem)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(3rem)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeInLeft: {
+          '0%': { opacity: '0', transform: 'translateX(-2rem)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+        fadeInRight: {
+          '0%': { opacity: '0', transform: 'translateX(2rem)' },
+          '100%': { opacity: '1', transform: 'translateX(0)' },
+        },
+      },
     },
   },
   plugins: [],

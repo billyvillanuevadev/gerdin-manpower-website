@@ -1,162 +1,192 @@
-# Gerdin Manpower Inc. Website
+# Gerdin Manpower Inc. - Next.js + Sanity CMS
 
-A modern, responsive website for Gerdin Manpower Inc. built with HTML and TailwindCSS.
+A modern, responsive website built with Next.js 14 and Sanity CMS for content management.
 
-## Project Structure
+## 🚀 Features
+
+- **Next.js 14** with App Router
+- **Sanity CMS** for content management
+- **TailwindCSS** for styling
+- **TypeScript** for type safety
+- **Responsive Design** with mobile-first approach
+- **SEO Optimized** with proper meta tags
+- **Scroll Animations** with Intersection Observer
+- **Job Application System** with form validation
+- **Dynamic Content** from Sanity CMS
+
+## 📁 Project Structure
 
 ```
 gerdin/
 ├── src/
-│   ├── css/
-│   │   └── input.css           # TailwindCSS input file
-│   ├── pages/                  # Source pages (if needed)
-│   └── assets/                 # Images, icons, etc.
-├── dist/
-│   ├── css/
-│   │   └── style.css          # Compiled CSS (generated)
-│   ├── index.html             # Who We Are (Homepage)
-│   ├── why-choose-us.html     # Why Choose Us?
-│   ├── who-we-serve.html      # Who We Serve and Place
-│   ├── job-openings.html      # Job Openings
-│   └── contact.html           # Contact Us
-├── tailwind.config.js         # TailwindCSS configuration
-├── package.json               # Dependencies and scripts
-└── README.md                  # This file
+│   ├── app/                    # Next.js App Router pages
+│   │   ├── globals.css        # Global styles
+│   │   ├── layout.tsx         # Root layout
+│   │   └── page.tsx           # Homepage
+│   ├── components/            # React components
+│   │   ├── Common/           # Shared components
+│   │   ├── Hero/             # Hero section
+│   │   ├── Layout/           # Layout components
+│   │   └── Navigation/       # Navigation components
+│   ├── hooks/                # Custom React hooks
+│   ├── lib/                  # Utility functions
+│   ├── types/                # TypeScript types
+├── sanity/                   # Sanity CMS configuration
+│   ├── schemas/             # Content schemas
+│   └── lib/                 # Sanity client
+├── public/                  # Static assets
+└── dist/                    # Original HTML version (legacy)
 ```
 
-## Pages
+## 🛠️ Setup Instructions
 
-1. **Who We Are** (`index.html`) - Homepage with company introduction
-2. **Why Choose Us?** (`why-choose-us.html`) - Company advantages and benefits
-3. **Who We Serve and Place** (`who-we-serve.html`) - Industries and professionals served
-4. **Job Openings** (`job-openings.html`) - Current job opportunities
-5. **Contact Us** (`contact.html`) - Contact form and company information
+### 1. Install Dependencies
 
-## Features
-
-### Design & Layout
-- **Responsive Design**: Mobile-first approach with full responsiveness
-- **Modern UI**: Clean, professional design with TailwindCSS
-- **Custom Color Scheme**: Gerdin blue theme with professional grays
-- **Typography**: Inter and Poppins fonts for readability and elegance
-
-### Components
-- **Navigation**: Sticky header with mobile hamburger menu
-- **Hero Sections**: Engaging banners on each page
-- **Cards**: Professional content cards with hover effects
-- **Forms**: Contact form with file upload capability
-- **Footer**: Comprehensive site footer with links and contact info
-
-### Interactive Elements
-- Mobile-responsive navigation menu
-- Hover effects on buttons and cards
-- Form validation (basic)
-- Smooth scrolling and transitions
-
-## Getting Started
-
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-1. **Clone or navigate to the project directory**
-   ```bash
-   cd gerdin
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Build CSS**
-   ```bash
-   npm run build
-   ```
-
-4. **For development (watch mode)**
-   ```bash
-   npm run dev
-   ```
-
-5. **Serve the website locally**
-   ```bash
-   npm run serve
-   ```
-
-## Development
-
-### Available Scripts
-
-- `npm run dev` - Start TailwindCSS in watch mode for development
-- `npm run build` - Build and minify CSS for production
-- `npm run serve` - Start a local HTTP server to preview the site
-
-### Customization
-
-#### Colors
-Edit the color scheme in `tailwind.config.js`:
-```javascript
-colors: {
-  'gerdin-blue': { /* custom blue shades */ },
-  'gerdin-gray': { /* custom gray shades */ }
-}
+```bash
+npm install
 ```
 
-#### Typography
-Fonts are configured in `src/css/input.css` and `tailwind.config.js`
+### 2. Set Up Sanity
 
-#### Content
-- Update company information in all HTML files
-- Replace placeholder contact information
-- Add actual job listings
-- Update company description and services
-
-## Deployment
-
-1. **Build for production**
+1. **Create Sanity account** at [sanity.io](https://sanity.io)
+2. **Create new project**:
    ```bash
-   npm run build
+   npm install -g @sanity/cli
+   sanity init
+   ```
+3. **Get your Project ID and Dataset name**
+4. **Copy environment variables**:
+   ```bash
+   cp .env.local.example .env.local
+   ```
+5. **Update `.env.local`** with your Sanity credentials:
+   ```
+   NEXT_PUBLIC_SANITY_PROJECT_ID=your_project_id_here
+   NEXT_PUBLIC_SANITY_DATASET=production
+   SANITY_API_TOKEN=your_api_token_here
    ```
 
-2. **Upload the `dist/` folder contents to your web server**
+### 3. Deploy Sanity Studio
 
-## Browser Support
+```bash
+sanity deploy
+```
 
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
+### 4. Start Development Server
 
-## Customization Notes
+```bash
+npm run dev
+```
 
-### To Update Company Information:
-1. Replace `[Phone Number]`, `[Email Address]`, `[Company Address]` placeholders
-2. Update company description and services
-3. Add actual job listings to the job openings page
-4. Update hero section content based on your requirements
+Visit [http://localhost:3000](http://localhost:3000) to see the website.
 
-### To Add Images:
-1. Place images in `src/assets/` folder
-2. Reference them in HTML with relative paths: `./assets/image.jpg`
-3. Add image optimization if needed
+### 5. Access Sanity Studio
 
-### To Modify Styles:
-1. Edit `src/css/input.css` for custom styles
-2. Modify `tailwind.config.js` for theme customization
-3. Run `npm run dev` to see changes in real-time
+Visit your deployed Sanity Studio (e.g., `yourproject.sanity.studio`) to add content.
 
-## Next Steps
+## 📊 Content Types (Schemas)
 
-The layout structure is complete and ready for content. Please provide the specific content for each section so I can populate:
+### Hero Content
+- Rotating homepage hero sections
+- Fields: headline, subheadline, CTA text/link, order
 
-1. **Who We Are** - Company history, mission, vision, values
-2. **Why Choose Us?** - Competitive advantages, benefits, testimonials
-3. **Who We Serve and Place** - Detailed industry descriptions and professional categories
-4. **Job Openings** - Actual job listings and application process
-5. **Contact Us** - Real contact information and location details
+### Pages
+- Dynamic page content with sections
+- Fields: title, slug, meta description, banner, content blocks
 
-The current pages have placeholder content that can be easily replaced with your actual company information.
+### Job Openings
+- Job listings with categories and details
+- Fields: title, company, location, category, description, requirements
+
+### Company Information
+- Contact details, address, business hours
+- Fields: company name, address, phone, email, map coordinates
+
+### Social Media
+- Social media links and profiles
+- Fields: platform, URL, display order
+
+### Navigation
+- Dynamic navigation menus
+- Fields: menu items with labels and links
+
+## 🎨 Styling
+
+The project uses TailwindCSS with custom Gerdin brand colors:
+
+- **Primary Green**: `gerdin-green-*`
+- **Dark Green**: `gerdin-dark-green`
+- **Gray Scale**: `gerdin-gray-*`
+- **Blue Accents**: `gerdin-blue-*`
+
+## 🔧 Development Scripts
+
+```bash
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Run type checking
+npm run type-check
+
+# Run ESLint
+npm run lint
+```
+
+## 📱 Components
+
+### Navigation
+- `Navbar` - Main navigation with scroll effects
+- `MobileDrawer` - Mobile menu drawer
+
+### Hero
+- `HeroSection` - Homepage hero with rotating content
+
+### Common
+- `AnimatedSection` - Scroll-triggered animations
+- `Footer` - Site footer with company info
+
+## 🔗 API Routes
+
+The project uses Sanity's Content API for data fetching:
+
+- `getHeroContents()` - Fetch hero content
+- `getActiveJobOpenings()` - Fetch job listings
+- `getCompanyInfo()` - Fetch company information
+- `getSocialMediaLinks()` - Fetch social media links
+
+## 📈 Performance
+
+- **Image Optimization** with Next.js Image component
+- **Code Splitting** with Next.js App Router
+- **Static Generation** for better performance
+- **Optimized Fonts** with Google Fonts preload
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+1. Push to GitHub
+2. Connect repository to Vercel
+3. Add environment variables
+4. Deploy
+
+### Other Platforms
+The project can be deployed to any platform that supports Node.js:
+- Netlify
+- Railway
+- DigitalOcean App Platform
+
+## 📞 Support
+
+For questions or support, contact:
+- **Email**: gerdinmanpower@yahoo.com
+- **Phone**: +63 02-2560521
+
+---
+
+Built with ❤️ using Next.js and Sanity CMS
