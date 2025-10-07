@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Gerdin Manpower Inc.</title>
+    <meta name="description" content="Get in touch with Gerdin Manpower Inc. for your recruitment and manpower needs.">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/favicon/android-chrome-512x512.png">
+    <script src="./js/main.js" defer></script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-lg fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto">
+            <div class="flex justify-between items-center py-2">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2 lg:space-x-4 hover:opacity-80 transition-opacity duration-300">
+                    <img src="./assets/images/logo.jpg" alt="Gerdin Manpower Inc. Logo" class="h-10 w-10 lg:h-16 lg:w-16">
+                    <div>
+                        <h1 id="company-name" class="text-sm lg:text-lg font-heading font-semibold text-gerdin-gray-900 transition-colors duration-300">Gerdin Manpower Inc.</h1>
+                        <p id="company-tagline" class="hidden lg:block text-xs text-gerdin-gray-600 transition-colors duration-300">Manpower Solutions</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="nav-link-scrolled uppercase">Who We Are</a>
+                    <a href="why-choose-us.html" class="nav-link-scrolled uppercase">Why Choose Us?</a>
+                    <a href="who-we-serve.html" class="nav-link-scrolled uppercase">Who We Serve and Place</a>
+                    <a href="job-openings.html" class="nav-link-scrolled uppercase">Job Openings</a>
+                    <a href="contact.html" class="nav-link-scrolled-active uppercase">Contact Us</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-button" class="text-gerdin-gray-700 hover:text-gerdin-dark-green focus:outline-none transition-colors duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobile-drawer-overlay" class="lg:hidden fixed inset-0 bg-black bg-opacity-50 z-40 hidden transition-opacity duration-300"></div>
+    <div id="mobile-drawer" class="lg:hidden fixed top-0 right-0 h-full w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="flex flex-col h-full">
+            <!-- Close Button -->
+            <div class="flex justify-end p-4">
+                <button id="close-drawer" class="text-gerdin-gray-500 hover:text-gerdin-gray-700 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Drawer Navigation -->
+            <nav class="flex-1 py-6">
+                <div class="space-y-1 px-4">
+                    <a href="index.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors uppercase">Who We Are</a>
+                    <a href="why-choose-us.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors uppercase">Why Choose Us?</a>
+                    <a href="who-we-serve.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors uppercase">Who We Serve and Place</a>
+                    <a href="job-openings.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors uppercase">Job Openings</a>
+                    <a href="contact.html" class="block py-3 px-4 text-gerdin-dark-green font-semibold bg-gerdin-green-50 rounded-lg uppercase">Contact Us</a>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[360px] lg:h-[360px] flex items-center justify-center overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+            </div>
+            <!-- Dark overlay -->
+            <div class="absolute inset-0 bg-black bg-opacity-60"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 container mx-auto text-center text-white px-4 fade-in-up">
+                <h1 class="text-4xl lg:text-6xl font-heading font-bold mb-6 fade-in-up" style="animation-delay: 0.1s;">
+                    Contact Us
+                </h1>
+                <p class="text-xl lg:text-2xl mb-8 max-w-3xl mx-auto fade-in-up" style="animation-delay: 0.2s;">
+                    Ready to connect? We're here to help you find the perfect talent or your next opportunity.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section-padding bg-white fade-in-up">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="fade-in-up">
+                        <h2 class="text-3xl font-heading font-bold text-gerdin-gray-900 mb-6">Get in Touch</h2>
+                        <p class="text-gerdin-gray-600 mb-8">
+                            Fill out the form below and we'll get back to you as soon as possible.
+                        </p>
+
+                        <form class="space-y-6 fade-in-up" style="animation-delay: 0.1s;">
+                            <!-- Name Fields -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="firstName" class="block text-sm font-medium text-gerdin-gray-700 mb-2">First Name *</label>
+                                    <input type="text" id="firstName" name="firstName" required
+                                           class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent">
+                                </div>
+                                <div>
+                                    <label for="lastName" class="block text-sm font-medium text-gerdin-gray-700 mb-2">Last Name *</label>
+                                    <input type="text" id="lastName" name="lastName" required
+                                           class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent">
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gerdin-gray-700 mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email" required
+                                       class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent">
+                            </div>
+
+                            <!-- Phone -->
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gerdin-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone"
+                                       class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent">
+                            </div>
+
+                            <!-- Subject -->
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gerdin-gray-700 mb-2">Subject *</label>
+                                <select id="subject" name="subject" required
+                                        class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent">
+                                    <option value="">Select a subject</option>
+                                    <option value="job-inquiry">Job Inquiry</option>
+                                    <option value="employer-services">Employer Services</option>
+                                    <option value="general-inquiry">General Inquiry</option>
+                                    <option value="partnership">Partnership Opportunity</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Message -->
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gerdin-gray-700 mb-2">Message *</label>
+                                <textarea id="message" name="message" rows="6" required
+                                          class="w-full px-4 py-3 border border-gerdin-gray-300 rounded-lg focus:ring-2 focus:ring-gerdin-blue-500 focus:border-transparent"
+                                          placeholder="Tell us about your needs or inquiry..."></textarea>
+                            </div>
+
+
+                            <!-- Submit Button -->
+                            <div>
+                                <button type="submit" class="btn-primary w-full">
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="fade-in-up" style="animation-delay: 0.2s;">
+                        <h2 class="text-3xl font-heading font-bold text-gerdin-gray-900 mb-6">Contact Information</h2>
+
+                        <!-- Contact Cards -->
+                        <div class="space-y-6">
+                            <!-- Office Location -->
+                            <div class="card p-6 fade-in-up">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gerdin-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-gerdin-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Office Address</h3>
+                                        <p class="text-gerdin-gray-600">
+                                            6th Floor De Leon Center Building<br>
+                                            1151 M.H Del Pilar Street Corner<br>
+                                            Nuestra Sra. De Guia Street<br>
+                                            Ermita, Manila, Philippines
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="card p-6 fade-in-up">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gerdin-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-gerdin-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Phone & Fax</h3>
+                                        <p class="text-gerdin-gray-600">
+                                            Phone: <a href="tel:+6322560521" class="hover:text-gerdin-dark-green transition-colors">+63 02-2560521</a><br>
+                                            Fax: 2560523 / 2560528
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="card p-6 fade-in-up">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gerdin-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-gerdin-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Email Address</h3>
+                                        <p class="text-gerdin-gray-600">
+                                            <a href="mailto:gerdinmanpower@yahoo.com" class="hover:text-gerdin-dark-green transition-colors">gerdinmanpower@yahoo.com</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Business Hours -->
+                            <div class="card p-6 fade-in-up">
+                                <div class="flex items-start space-x-4">
+                                    <div class="w-12 h-12 bg-gerdin-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <svg class="w-6 h-6 text-gerdin-dark-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Business Hours</h3>
+                                        <p class="text-gerdin-gray-600">
+                                            Monday - Friday: 8:00 AM - 6:00 PM<br>
+                                            Saturday: 9:00 AM - 2:00 PM<br>
+                                            Sunday: Closed
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="mt-8 fade-in-up">
+                            <h3 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-4">Follow Us</h3>
+                            <div class="flex space-x-4">
+                                <a href="https://www.facebook.com/GERDINTERNATIONALMANPOWERINC/" target="_blank" class="w-10 h-10 bg-gerdin-dark-green hover:bg-gerdin-green-700 text-white rounded-lg flex items-center justify-center transition-colors">
+                                    <span class="sr-only">Facebook</span>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M20 10C20 4.477 15.523 0 10 0S0 4.477 0 10c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V10h2.54V7.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V10h2.773l-.443 2.89h-2.33v6.988C16.343 19.128 20 14.991 20 10z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://ph.linkedin.com/company/gerdin-international-manpower-inc" target="_blank" class="w-10 h-10 bg-gerdin-dark-green hover:bg-gerdin-green-700 text-white rounded-lg flex items-center justify-center transition-colors">
+                                    <span class="sr-only">LinkedIn</span>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm-1.337 9.763H6.34v-8.59H3.667v8.59zM17.668 1H2.328C1.595 1 1 1.581 1 2.298v15.403C1 18.418 1.595 19 2.328 19h15.34c.734 0 1.332-.582 1.332-1.299V2.298C19 1.581 18.402 1 17.668 1z" clip-rule="evenodd"></path>
+                                    </svg>
+                                </a>
+                                <a href="#" class="w-10 h-10 bg-gerdin-dark-green hover:bg-gerdin-green-700 text-white rounded-lg flex items-center justify-center transition-colors">
+                                    <span class="sr-only">Twitter</span>
+                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M6.29 18.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0020 3.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.073 4.073 0 01.8 7.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 010 16.407a11.616 11.616 0 006.29 1.84"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="h-96 fade-in-up">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.362642736669!2d120.97704492544827!3d14.578400235905322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cb52b99ba401%3A0xa597e8d9ac42a621!2sDe%20Leon%20Building!5e0!3m2!1sen!2sph!4v1759139654363!5m2!1sen!2sph" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gerdin-green-50 text-gerdin-gray-800 section-padding">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="./assets/images/logo.jpg" alt="Gerdin Logo" class="h-8 w-auto">
+                        <span class="text-lg font-heading font-semibold">Gerdin Manpower Inc.</span>
+                    </div>
+                    <p class="text-gerdin-gray-600 mb-4">
+                        Your trusted partner in recruitment and manpower solutions.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Who We Are</a></li>
+                        <li><a href="why-choose-us.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Why Choose Us?</a></li>
+                        <li><a href="who-we-serve.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Who We Serve</a></li>
+                        <li><a href="job-openings.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Job Openings</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Contact Info</h3>
+                    <div class="space-y-3 text-gerdin-gray-600">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <div>
+                                <p><a href="tel:+6322560521" class="hover:text-gerdin-dark-green transition-colors">+63 02-2560521</a></p>
+                                <p class="text-sm text-gerdin-gray-500">Fax: 2560523 / 2560528</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <p><a href="mailto:gerdinmanpower@yahoo.com" class="hover:text-gerdin-dark-green transition-colors">gerdinmanpower@yahoo.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Our Office -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Our Office</h3>
+                    <div class="flex items-start space-x-3">
+                        <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <p class="leading-relaxed text-gerdin-gray-600">6th Floor De Leon Center Building, 1151 M.H Del Pilar Street Corner, Nuestra Sra. De Guia Street, Ermita, Manila, Philippines</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gerdin-dark-green mt-12 pt-8 text-center">
+                <p class="text-gerdin-gray-600">
+                    &copy; 2024 Gerdin Manpower Inc. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for form -->
+    <script>
+        // Form submission (placeholder)
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+        });
+    </script>
+</body>
+</html>

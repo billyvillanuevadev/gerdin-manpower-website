@@ -1,0 +1,20 @@
+{
+  "name": "gerdin",
+  "version": "1.0.0",
+  "description": "Gerdin Manpower Inc. Corporate Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/css/input.css -o ./dist/css/style.css --watch",
+    "build": "tailwindcss -i ./src/css/input.css -o ./dist/css/style.css --minify",
+    "serve": "npx http-server dist -p 3000 -o"
+  },
+  "keywords": ["manpower", "recruitment", "tailwindcss", "website"],
+  "author": "Gerdin Manpower Inc.",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "http-server": "^14.1.1"
+  }
+}

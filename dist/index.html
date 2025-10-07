@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who We Are | Gerdin Manpower Inc.</title>
+    <meta name="description" content="Gerdin Manpower Inc. - Your trusted partner in recruitment and manpower solutions.">
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./assets/favicon/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/favicon/android-chrome-512x512.png">
+</head>
+<body class="bg-white">
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section with Video Background -->
+        <section class="hero-video min-h-screen flex items-center justify-center relative">
+            <!-- Navigation -->
+            <nav id="navbar" class="bg-transparent fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+                <div class="container mx-auto">
+                    <div class="flex justify-between items-center py-2">
+                        <!-- Logo -->
+                        <a href="index.html" class="flex items-center space-x-2 lg:space-x-4 hover:opacity-80 transition-opacity duration-300">
+                            <img src="./assets/images/logo.jpg" alt="Gerdin Manpower Inc. Logo" class="h-10 w-10 lg:h-16 lg:w-16">
+                            <div>
+                                <h1 id="company-name" class="text-sm lg:text-lg font-heading font-semibold text-white transition-colors duration-300">Gerdin Manpower Inc.</h1>
+                                <p id="company-tagline" class="hidden lg:block text-xs text-white transition-colors duration-300">Manpower  Solutions</p>
+                            </div>
+                        </a>
+
+                        <!-- Desktop Navigation -->
+                        <div class="hidden lg:flex items-center space-x-6">
+                            <a href="index.html" class="nav-link-active">Who We Are</a>
+                            <a href="why-choose-us.html" class="nav-link">Why Choose Us?</a>
+                            <a href="who-we-serve.html" class="nav-link">Who We Serve and Place</a>
+                            <a href="job-openings.html" class="nav-link">Job Openings</a>
+                            <a href="contact.html" class="nav-link">Contact Us</a>
+                        </div>
+
+                        <!-- Mobile Menu Button -->
+                        <div class="lg:hidden">
+                            <button id="mobile-menu-button" class="text-white hover:text-gerdin-green-200 focus:outline-none transition-colors duration-300">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </nav>
+
+            <!-- Mobile Drawer Navigation -->
+            <div id="mobile-drawer-overlay" class="lg:hidden fixed inset-0 bg-black bg-opacity-50 z-40 hidden transition-opacity duration-300"></div>
+            <div id="mobile-drawer" class="lg:hidden fixed top-0 right-0 h-full w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+                <div class="flex flex-col h-full">
+                    <!-- Close Button -->
+                    <div class="flex justify-end p-4">
+                        <button id="close-drawer" class="text-gerdin-gray-500 hover:text-gerdin-gray-700 transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Drawer Navigation -->
+                    <nav class="flex-1 py-6">
+                        <div class="space-y-1 px-4">
+                            <a href="index.html" class="block py-3 px-4 text-gerdin-dark-green font-semibold bg-gerdin-green-50 rounded-lg">Who We Are</a>
+                            <a href="why-choose-us.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors">Why Choose Us?</a>
+                            <a href="who-we-serve.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors">Who We Serve and Place</a>
+                            <a href="job-openings.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors">Job Openings</a>
+                            <a href="contact.html" class="block py-3 px-4 text-gerdin-gray-700 hover:text-gerdin-dark-green hover:bg-gerdin-green-50 rounded-lg transition-colors">Contact Us</a>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+            <!-- Video Background -->
+            <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
+                <source src="./assets/videos/hero-video.mp4" type="video/mp4">
+                <!-- Fallback for browsers that don't support video -->
+                <div class="absolute inset-0 bg-gradient-to-br from-gerdin-green-600 to-gerdin-green-800"></div>
+            </video>
+
+            <!-- Dark overlay for better text readability -->
+            <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 container mx-auto text-center text-white px-4">
+                <!-- Content Variation 1 -->
+                <div class="hero-content active" data-content="1">
+                    <h1 class="text-4xl lg:text-6xl font-heading font-bold mb-6" style="color: rgb(74, 222, 128);">
+                        Manpower Solutions
+                    </h1>
+                    <p class="text-xl lg:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed">
+                        Placing Filipino Manpower in Countries across Asia, Africa, and Europe. <br> We Source, Screen, and Select.
+                    </p>
+                    <a href="job-openings.html" class="btn-primary text-lg px-8 py-3">
+                        Job Openings
+                    </a>
+                </div>
+
+                <!-- Content Variation 2 -->
+                <div class="hero-content" data-content="2">
+                    <h1 class="text-4xl lg:text-6xl font-heading font-bold mb-6" style="color: rgb(74, 222, 128);">
+                        Professional Recruitment Services
+                    </h1>
+                    <p class="text-xl lg:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed">
+                        Years of Excellence in Connecting Filipino Talent with Global Opportunities.
+                    </p>
+                    <a href="job-openings.html" class="btn-primary text-lg px-8 py-3">
+                        Apply Now
+                    </a>
+                </div>
+
+                <!-- Content Variation 3 -->
+                <div class="hero-content" data-content="3">
+                    <h1 class="text-4xl lg:text-6xl font-heading font-bold mb-6" style="color: rgb(74, 222, 128);">
+                        Your Bridge to Global Careers
+                    </h1>
+                    <p class="text-xl lg:text-2xl mb-8 max-w-4xl mx-auto leading-relaxed">
+                        Empowering Filipino Workers Through Honest Service, Guided by Truth, Integrity, and Faith. Building Secure Futures One Job at a Time.
+                    </p>
+                    <a href="job-openings.html" class="btn-primary text-lg px-8 py-3">
+                        View Opportunities
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Split Section Component - About Our Company -->
+        <section class="split-section fade-in-section">
+            <div class="container mx-auto">
+                <h2 class="text-3xl lg:text-4xl font-heading font-bold text-gerdin-dark-green text-center mb-16 uppercase fade-in-up">
+                    About Our Company
+                </h2>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- Image -->
+                    <div class="order-2 lg:order-1 fade-in-left">
+                        <div class="aspect-w-16 aspect-h-12 rounded-xl overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                 alt="About Gerdin Manpower Inc."
+                                 class="w-full h-80 object-cover">
+                        </div>
+                    </div>
+                    <!-- Content -->
+                    <div class="order-1 lg:order-2 fade-in-right">
+                        <div class="prose prose-lg max-w-none">
+                            <p class="text-gerdin-gray-600 text-lg leading-relaxed">
+                                Gerdin International Manpower, Inc. is an active private recruitment agency specializing in the sourcing, screening, selection, and placement of professionals, skilled and semi-skilled Filipino manpower to its client employers in countries across Asia, Africa and Europe.
+                            </p>
+                            <p class="text-gerdin-gray-600 text-lg leading-relaxed mt-6">
+                                With a license just recently renewed by the Department of Migrant Workers (DMW) which will be effective until December 2028, Gerdin is supported by a team of professionals possessing over 28 years of collective experience in the field of recruitment.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tiles Grid Component - Mission & Vision -->
+        <section class="tiles-grid fade-in-section">
+            <div class="container mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Mission Tile -->
+                    <div class="card p-8 fade-in-left">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-gerdin-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-8 h-8 text-gerdin-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-heading font-bold text-gerdin-gray-900 mb-4 uppercase">Our Mission</h3>
+                            <p class="text-gerdin-gray-600 text-lg leading-relaxed">
+                                A firm commitment to deliver quality manpower recruitment services to client-employers while ensuring the welfare of recruited Filipino workers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Vision Tile -->
+                    <div class="card p-8 fade-in-right">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-gerdin-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <svg class="w-8 h-8 text-gerdin-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="text-2xl font-heading font-bold text-gerdin-gray-900 mb-4 uppercase">Our Vision</h3>
+                            <p class="text-gerdin-gray-600 text-lg leading-relaxed">
+                                To be the leading bridge between global opportunities and the hardworking Filipino, empowering lives through honest service, guided by truth, integrity, and faith in God — building a secure future for every Filipino family, one job at a time.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Item Grid Component - Our Team -->
+        <section class="item-grid fade-in-section">
+            <div class="container mx-auto">
+                <!-- Section Header -->
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-heading font-bold text-gerdin-dark-green mb-6 uppercase fade-in-up">
+                        Our Team
+                    </h2>
+                    <p class="text-lg text-gerdin-gray-600 max-w-4xl mx-auto leading-relaxed">
+                        Gerdin's dedicated team of recruitment specialists is the backbone of its success. With a collective experience of over 28 years, each team member brings a wealth of industry knowledge and expertise to their recruitment assignments. Pioneer team members ensure that new members are provided with essential information and knowledge to understand the various recruitment processes with the end goal of providing clients their needs for quality manpower.
+                    </p>
+                </div>
+
+                <!-- Team Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Team Member 1 -->
+                    <div class="card p-6 text-center fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                             alt="Team Member"
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">John Doe</h4>
+                        <p class="text-gerdin-gray-600 text-sm mb-3">Senior Recruitment Manager</p>
+                        <p class="text-gerdin-gray-500 text-sm">Specialized in Asia-Pacific recruitment with 8+ years experience.</p>
+                    </div>
+                    
+                    <!-- Team Member 2 -->
+                    <div class="card p-6 text-center fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                             alt="Team Member"
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Jane Smith</h4>
+                        <p class="text-gerdin-gray-600 text-sm mb-3">HR Operations Director</p>
+                        <p class="text-gerdin-gray-500 text-sm">Expert in compliance and worker welfare with 10+ years experience.</p>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="card p-6 text-center fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                             alt="Team Member"
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Michael Brown</h4>
+                        <p class="text-gerdin-gray-600 text-sm mb-3">Screening Specialist</p>
+                        <p class="text-gerdin-gray-500 text-sm">Skilled in candidate assessment and skills verification processes.</p>
+                    </div>
+
+                    <!-- Team Member 4 -->
+                    <div class="card p-6 text-center fade-in-up">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&q=80"
+                             alt="Team Member"
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h4 class="text-lg font-heading font-semibold text-gerdin-gray-900 mb-2">Sarah Wilson</h4>
+                        <p class="text-gerdin-gray-600 text-sm mb-3">Client Relations Manager</p>
+                        <p class="text-gerdin-gray-500 text-sm">Dedicated to maintaining strong client relationships and satisfaction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gerdin-green-50 text-gerdin-gray-800 section-padding">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="./assets/images/logo.jpg" alt="Gerdin Logo" class="h-8 w-auto">
+                        <span class="text-lg font-heading font-semibold">Gerdin Manpower Inc.</span>
+                    </div>
+                    <p class="text-gerdin-gray-600 mb-4">
+                        Your trusted partner in recruitment and manpower solutions.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Who We Are</a></li>
+                        <li><a href="why-choose-us.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Why Choose Us?</a></li>
+                        <li><a href="who-we-serve.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Who We Serve</a></li>
+                        <li><a href="job-openings.html" class="text-gerdin-gray-600 hover:text-gerdin-green-600 transition-colors">Job Openings</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Contact Info</h3>
+                    <div class="space-y-3 text-gerdin-gray-600">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <div>
+                                <p><a href="tel:+6322560521" class="hover:text-gerdin-dark-green transition-colors">+63 02-2560521</a></p>
+                                <p class="text-sm text-gerdin-gray-500">Fax: 2560523 / 2560528</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            <p><a href="mailto:gerdinmanpower@yahoo.com" class="hover:text-gerdin-dark-green transition-colors">gerdinmanpower@yahoo.com</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Our Office -->
+                <div>
+                    <h3 class="text-lg font-heading font-semibold mb-4 text-gerdin-gray-900">Our Office</h3>
+                    <div class="flex items-start space-x-3">
+                        <svg class="w-5 h-5 text-gerdin-dark-green mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <p class="leading-relaxed text-gerdin-gray-600">6th Floor De Leon Center Building, 1151 M.H Del Pilar Street Corner, Nuestra Sra. De Guia Street, Ermita, Manila, Philippines</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gerdin-dark-green mt-12 pt-8 text-center">
+                <p class="text-gerdin-gray-600">
+                    &copy; 2024 Gerdin Manpower Inc. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Bundle -->
+    <script src="./js/main.js"></script>
+
+    <!-- Hero Content Rotation Styles -->
+    <style>
+        .hero-content {
+            position: absolute;
+            top: -100px;
+            left: 0;
+            right: 0;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+            padding: 0 20px;
+        }
+
+        .hero-content.active {
+            opacity: 1;
+        }
+    </style>
+</body>
+</html>

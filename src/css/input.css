@@ -1,0 +1,118 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Roboto', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply text-white font-medium py-2 px-6 rounded-full transition-colors duration-200 inline-flex items-center justify-center;
+    background-color: rgb(74, 222, 128);
+  }
+
+  .btn-primary:hover {
+    background-color: rgb(34, 197, 94);
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gerdin-green-50 text-gerdin-dark-green border border-gerdin-dark-green font-medium py-2 px-6 rounded-full transition-colors duration-200 inline-flex items-center justify-center;
+  }
+
+  .btn-outline {
+    @apply bg-transparent hover:bg-gerdin-dark-green text-gerdin-dark-green hover:text-white border border-gerdin-dark-green font-medium py-2 px-6 rounded-full transition-all duration-200 inline-flex items-center justify-center;
+  }
+
+  .section-padding {
+    @apply py-16 lg:py-24;
+  }
+
+  .hero-gradient {
+    @apply bg-gradient-to-br from-gerdin-green-600 via-gerdin-green-700 to-gerdin-green-800;
+  }
+
+  .hero-video {
+    @apply relative overflow-hidden bg-black;
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gerdin-gray-100;
+  }
+
+  .nav-link {
+    @apply text-white hover:text-gerdin-green-200 font-light uppercase transition-colors duration-300;
+  }
+
+  .nav-link-active {
+    @apply text-white font-medium uppercase transition-colors duration-300;
+  }
+
+  .nav-link-scrolled {
+    @apply text-gerdin-gray-700 hover:text-gerdin-dark-green;
+  }
+
+  .nav-link-active-scrolled {
+    @apply text-gerdin-dark-green;
+  }
+
+  .split-section {
+    @apply section-padding bg-white;
+  }
+
+  .tiles-grid {
+    @apply section-padding bg-gerdin-green-50;
+  }
+
+  .item-grid {
+    @apply section-padding bg-white;
+  }
+
+  .rotating-text {
+    @apply transition-all duration-500 ease-in-out;
+  }
+
+  .fade-in-section {
+    @apply opacity-0 translate-y-8 transition-all duration-700 ease-out;
+  }
+
+  .fade-in-section.visible {
+    @apply opacity-100 translate-y-0;
+  }
+
+  .fade-in-up {
+    @apply opacity-0 translate-y-12 transition-all duration-700 ease-out;
+  }
+
+  .fade-in-up.visible {
+    @apply opacity-100 translate-y-0;
+  }
+
+  .fade-in-left {
+    @apply opacity-0 -translate-x-8 transition-all duration-700 ease-out;
+  }
+
+  .fade-in-left.visible {
+    @apply opacity-100 translate-x-0;
+  }
+
+  .fade-in-right {
+    @apply opacity-0 translate-x-8 transition-all duration-700 ease-out;
+  }
+
+  .fade-in-right.visible {
+    @apply opacity-100 translate-x-0;
+  }
+}
